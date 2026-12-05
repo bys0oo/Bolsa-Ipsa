@@ -342,5 +342,15 @@
     "fecha_entrada": "2026-11-28T03:03+00:00",
     "fecha_senal": "2026-11-27",
     "cerrada": false
+  },
+  {
+    "id": "RIPLEY.SN-2026-12-04",
+    "ticker": "RIPLEY.SN",
+    "tipo": "COMPRA",
+    "precio_entrada": 433.05,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-05T02:45+00:00",
+    "fecha_senal": "2026-12-04",
+    "cerrada": false
   }
 ]
