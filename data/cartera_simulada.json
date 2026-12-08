@@ -352,5 +352,35 @@
     "fecha_entrada": "2026-12-05T02:45+00:00",
     "fecha_senal": "2026-12-04",
     "cerrada": false
+  },
+  {
+    "id": "CMPC.SN-2026-12-07",
+    "ticker": "CMPC.SN",
+    "tipo": "VENTA",
+    "precio_entrada": NaN,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-08T06:58+00:00",
+    "fecha_senal": "2026-12-07",
+    "cerrada": false
+  },
+  {
+    "id": "BCI.SN-2026-12-07",
+    "ticker": "BCI.SN",
+    "tipo": "VENTA",
+    "precio_entrada": NaN,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-08T06:58+00:00",
+    "fecha_senal": "2026-12-07",
+    "cerrada": false
+  },
+  {
+    "id": "ENELAM.SN-2026-12-07",
+    "ticker": "ENELAM.SN",
+    "tipo": "VENTA",
+    "precio_entrada": NaN,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-08T06:58+00:00",
+    "fecha_senal": "2026-12-07",
+    "cerrada": false
   }
 ]
