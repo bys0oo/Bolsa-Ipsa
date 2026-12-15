@@ -382,5 +382,15 @@
     "fecha_entrada": "2026-12-08T06:58+00:00",
     "fecha_senal": "2026-12-07",
     "cerrada": false
+  },
+  {
+    "id": "SK.SN-2026-12-14",
+    "ticker": "SK.SN",
+    "tipo": "VENTA",
+    "precio_entrada": 1518.1,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-15T15:14+00:00",
+    "fecha_senal": "2026-12-14",
+    "cerrada": false
   }
 ]
