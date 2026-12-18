@@ -392,5 +392,15 @@
     "fecha_entrada": "2026-12-15T15:14+00:00",
     "fecha_senal": "2026-12-14",
     "cerrada": false
+  },
+  {
+    "id": "MALLPLAZA.SN-2026-12-17",
+    "ticker": "MALLPLAZA.SN",
+    "tipo": "VENTA",
+    "precio_entrada": 3301.1,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-18T00:10+00:00",
+    "fecha_senal": "2026-12-17",
+    "cerrada": false
   }
 ]
