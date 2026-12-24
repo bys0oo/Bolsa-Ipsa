@@ -351,7 +351,11 @@
     "monto_clp": 1000000,
     "fecha_entrada": "2026-12-05T02:45+00:00",
     "fecha_senal": "2026-12-04",
-    "cerrada": false
+    "cerrada": true,
+    "fecha_cierre": "2026-12-24T01:08+00:00",
+    "precio_cierre": 424.98,
+    "ganancia_clp_final": -18635.26,
+    "ganancia_pct_final": -1.8635
   },
   {
     "id": "CMPC.SN-2026-12-07",
@@ -401,6 +405,16 @@
     "monto_clp": 1000000,
     "fecha_entrada": "2026-12-18T00:10+00:00",
     "fecha_senal": "2026-12-17",
+    "cerrada": false
+  },
+  {
+    "id": "RIPLEY.SN-2026-12-23",
+    "ticker": "RIPLEY.SN",
+    "tipo": "VENTA",
+    "precio_entrada": 424.98,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-24T01:08+00:00",
+    "fecha_senal": "2026-12-23",
     "cerrada": false
   }
 ]
