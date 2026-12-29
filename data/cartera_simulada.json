@@ -426,5 +426,25 @@
     "fecha_entrada": "2026-12-25T01:03+00:00",
     "fecha_senal": "2026-12-24",
     "cerrada": false
+  },
+  {
+    "id": "SQM-B.SN-2026-12-28",
+    "ticker": "SQM-B.SN",
+    "tipo": "VENTA",
+    "precio_entrada": NaN,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-29T03:28+00:00",
+    "fecha_senal": "2026-12-28",
+    "cerrada": false
+  },
+  {
+    "id": "CAP.SN-2026-12-28",
+    "ticker": "CAP.SN",
+    "tipo": "VENTA",
+    "precio_entrada": NaN,
+    "monto_clp": 1000000,
+    "fecha_entrada": "2026-12-29T03:28+00:00",
+    "fecha_senal": "2026-12-28",
+    "cerrada": false
   }
 ]
